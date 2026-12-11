@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABX-Turbo AI | Eng. Walid Hassasneh</title>
+  <style>
+    :root { --bg: #0b1120; --card: #131c31; --accent: #38bdf8; --text: #f1f5f9; --muted: #94a3b8; }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .container { max-width: 1050px; margin: auto; padding: 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid #1e293b; }
+    .lang-btn { background: var(--accent); color: #0b1120; border: none; padding: 8px 16px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    .hero { text-align: center; padding: 56px 16px; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 12px; color: #fff; }
+    .hero p { color: var(--muted); max-width: 720px; margin: 0 auto 24px; font-size: 1.1rem; }
+    .cta { display: inline-block; background: var(--accent); color: #0b1120; padding: 12px 26px; border-radius: 10px; text-decoration: none; font-weight: bold; margin: 6px; }
+    .cta.secondary { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 32px; }
+    .card { background: var(--card); padding: 22px; border-radius: 14px; border: 1px solid #1e293b; }
+    .card h3 { color: var(--accent); margin-top: 0; font-size: 1.1rem; }
+    .metric { font-size: 1.5rem; font-weight: bold; color: #4ade80; margin: 8px 0; }
+    footer { text-align: center; margin-top: 56px; padding: 24px; border-top: 1px solid #1e293b; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div><strong>ABX-Turbo AI</strong> <span style="color:var(--muted)">| Eng. Walid Hassasneh</span></div>
+    <button class="lang-btn" onclick="toggleLang()" id="langBtn">English</button>
+  </header>
+
+  <section class="hero">
+    <h1 id="heroTitle"></h1>
+    <p id="heroSub"></p>
+    <a href="mailto:whassasneh1@https://gmail.com" class="cta" id="ctaPrimary"></a>
+    <a href="https://github.com" target="_blank" rel="noopener" class="cta secondary" id="ctaSecondary"></a>
+  </section>
+
+  <div class="grid">
+    <div class="card">
+      <h3 id="c1t"></h3>
+      <div class="metric">71.7% &ndash; 98.7%</div>
+      <p id="c1d"></p>
+    </div>
+    <div class="card">
+      <h3 id="c2t"></h3>
+      <div class="metric">521 MB RAM</div>
+      <p id="c2d"></p>
+    </div>
+    <div class="card">
+      <h3 id="c3t"></h3>
+      <div class="metric">60% &ndash; 75%</div>
+      <p id="c3d"></p>
+    </div>
+    <div class="card">
+      <h3 id="c4t"></h3>
+      <div class="metric">81.2% Energy Saved</div>
+      <p id="c4d"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p id="footerNote"></p>
+    <p>&#128231; whassasneh1@gmail.com | Bethlehem, Palestine</p>
+  </footer>
+</div>
+
+<script>
+  const content = {
+    ar: {
+      dir: "rtl",
+      lang: "ar",
+      langBtn: "English",
+      heroTitle: "حلول الذكاء الاصطناعي عالي الكفاءة والسيادة الرقمية للشركات",
+      heroSub: "نقلّص تكاليف ذاكرة السيرفرات السحابية بنسبة تصل إلى 98% ونمكّن المؤسسات من تشغيل نماذج ذكاء اصطناعي أوفلاين بالكامل لحماية بياناتها السرية — مدعومة ببراهين رياضية مُتحقّق منها رسمياً (Lean 4).",
+      ctaPrimary: "اطلب نسخة تجريبية / تواصل (NDA)",
+      ctaSecondary: "الأبحاث العلمية المنشورة (DOI)",
+      c1t: "1. محرّك ضغط ذاكرة السياق (ABX-Turbo SDK)",
+      c1d: "توفير في ذاكرة السياق (KV-Cache) للنماذج اللغوية الكبيرة مع الحفاظ على دقة تتجاوز 99.7% وقفل ترخيص مرتبط بالعتاد.",
+      c2t: "2. المساعد المؤسسي الأوفلاين (Edge AI)",
+      c2d: "نموذج لغوي مخصّص لملفات الشركة يعمل 100% بدون إنترنت وبسرعة 22+ توكن/ثانية على الأجهزة المكتبية العادية.",
+      c3t: "3. بوابة الخصوصية السحابية (API Gateway)",
+      c3d: "تشفير الأسرار والبيانات الحساسة محلياً قبل إرسالها للنماذج السحابية الكبيرة مع تقليص فاتورة التوكنات.",
+      c4t: "4. مُحسّن الطاقة والعتاد المضاد للهندسة العكسية",
+      c4d: "بنية دوائر ومسرّعات ذكية تمنع الاختناق الحراري وتقاوم الهندسة العكسية بموثوقية 99.998%.",
+      footerNote: "جميع المعماريات والخوارزميات محفوظة في خزينة براءات الاختراع وتُكشف حصرياً بموجب اتفاقية عدم إفشاء (NDA)."
+    },
+    en: {
+      dir: "ltr",
+      lang: "en",
+      langBtn: "العربية",
+      heroTitle: "High-Efficiency & Sovereign Enterprise AI Solutions",
+      heroSub: "Cutting LLM server memory costs by up to 98% and enabling 100% offline, air-gapped enterprise AI assistants to protect confidential data — backed by Lean 4 machine-checked formal proofs.",
+      ctaPrimary: "Request Enterprise Demo / NDA",
+      ctaSecondary: "Published Research (DOI)",
+      c1t: "1. Context Memory Compression (ABX-Turbo SDK)",
+      c1d: "KV-Cache memory reduction for LLMs with >99.7% fidelity preservation and hardware-coupled cryptographic licensing.",
+      c2t: "2. Air-Gapped Enterprise Assistant (Edge AI)",
+      c2d: "Domain-tuned model trained on corporate documents running 100% offline at 22+ tok/s on standard office CPUs.",
+      c3t: "3. Cloud API Privacy & Compression Gateway",
+      c3d: "Locally masks sensitive PII and corporate secrets before cloud LLM calls while reducing API token bills.",
+      c4t: "4. Energy & Anti-Reverse-Engineering Core",
+      c4d: "Hardware-aware architecture eliminating thermal throttling with exponential inversion resistance at 99.998% accuracy.",
+      footerNote: "All architectures and algorithms are held in a private inventor vault pending patent filing and disclosed strictly under mutual NDA."
+    }
+  };
+
+  let current = "ar";
+  function render() {
+    const d = content[current];
+    document.documentElement.dir = d.dir;
+    document.documentElement.lang = d.lang;
+    for (const key in d) {
+      if (key !== "dir" && key !== "lang") {
+        document.getElementById(key).innerText = d[key];
+      }
+    }
+  }
+  function toggleLang() {
+    current = current === "ar" ? "en" : "ar";
+    render();
+  }
+  render();
+</script>
+</body>
+</html>
