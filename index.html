@@ -8,18 +8,18 @@
     :root { --bg: #0b1120; --card: #131c31; --accent: #38bdf8; --text: #f1f5f9; --muted: #94a3b8; }
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.65; }
-    .container { max-width: 1050px; margin: auto; padding: 24px; }
+    .container { max-width: 1120px; margin: auto; padding: 24px; }
     header { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid #1e293b; }
     .lang-btn { background: var(--accent); color: #0b1120; border: none; padding: 8px 16px; border-radius: 8px; font-weight: bold; cursor: pointer; }
-    .hero { text-align: center; padding: 56px 16px; }
+    .hero { text-align: center; padding: 48px 16px; }
     .hero h1 { font-size: 2.2rem; margin-bottom: 12px; color: #fff; }
-    .hero p { color: var(--muted); max-width: 720px; margin: 0 auto 24px; font-size: 1.1rem; }
+    .hero p { color: var(--muted); max-width: 760px; margin: 0 auto 24px; font-size: 1.1rem; }
     .cta { display: inline-block; background: var(--accent); color: #0b1120; padding: 12px 26px; border-radius: 10px; text-decoration: none; font-weight: bold; margin: 6px; }
     .cta.secondary { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 32px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 32px; }
     .card { background: var(--card); padding: 22px; border-radius: 14px; border: 1px solid #1e293b; }
     .card h3 { color: var(--accent); margin-top: 0; font-size: 1.1rem; }
-    .metric { font-size: 1.5rem; font-weight: bold; color: #4ade80; margin: 8px 0; }
+    .metric { font-size: 1.45rem; font-weight: bold; color: #4ade80; margin: 8px 0; direction: ltr; display: inline-block; }
     footer { text-align: center; margin-top: 56px; padding: 24px; border-top: 1px solid #1e293b; color: var(--muted); font-size: 0.9rem; }
   </style>
 </head>
@@ -33,8 +33,8 @@
   <section class="hero">
     <h1 id="heroTitle"></h1>
     <p id="heroSub"></p>
-    <a href="mailto:whassasnehl@https://gmail.com" class="cta" id="ctaPrimary"></a>
-    <a href="https://github.com" target="_blank" rel="noopener" class="cta secondary" id="ctaSecondary"></a>
+    <a href="mailto:whassasnehl@gmail.com" class="cta" id="ctaPrimary"></a>
+    <a href="https://github.com/whassasneh/Walid-Hassasneh-Research" target="_blank" rel="noopener" class="cta secondary" id="ctaSecondary"></a>
   </section>
 
   <div class="grid">
@@ -57,6 +57,21 @@
       <h3 id="c4t"></h3>
       <div class="metric">81.2% Energy Saved</div>
       <p id="c4d"></p>
+    </div>
+    <div class="card">
+      <h3 id="c5t"></h3>
+      <div class="metric">Up to 90 GB Saved</div>
+      <p id="c5d"></p>
+    </div>
+    <div class="card">
+      <h3 id="c6t"></h3>
+      <div class="metric">75% &ndash; 90% Bandwidth</div>
+      <p id="c6d"></p>
+    </div>
+    <div class="card">
+      <h3 id="c7t"></h3>
+      <div class="metric">99.96% RAM Saved</div>
+      <p id="c7d"></p>
     </div>
   </div>
 
@@ -84,6 +99,12 @@
       c3d: "تشفير الأسرار والبيانات الحساسة محلياً قبل إرسالها للنماذج السحابية الكبيرة مع تقليص فاتورة التوكنات.",
       c4t: "4. مُحسّن الطاقة والعتاد المضاد للهندسة العكسية",
       c4d: "بنية دوائر ومسرّعات ذكية تمنع الاختناق الحراري وتقاوم الهندسة العكسية بموثوقية 99.998%.",
+      c5t: "5. ضغط أوزان النماذج والذاكرة الهجينة",
+      c5d: "تقليص أوزان مصفوفات الانتباه بنسبة تصل إلى 45.6% وتوفير حتى 90 GB في النماذج العملاقة (405B) لمضاعفة طول السياق.",
+      c6t: "6. بث وضغط الفيديو الموتّري المشفّر",
+      c6d: "منظومة خادم وعميل لضغط وبث الفيديو عالي الدقة بقفل تشفيري مزدوج مرتبط بالعتاد والزمن (HWID + Time-Lock).",
+      c7t: "7. محاكي الحوسبة الكمومية الموثّق (Lean 4)",
+      c7d: "كسر جدار الذاكرة الأسّي (50–60+ Qubits) بدقة تتجاوز 99.7% وبراهين رياضية مُتحقّق منها رسمياً.",
       footerNote: "جميع المعماريات والخوارزميات محفوظة في خزينة براءات الاختراع وتُكشف حصرياً بموجب اتفاقية عدم إفشاء (NDA)."
     },
     en: {
@@ -102,6 +123,12 @@
       c3d: "Locally masks sensitive PII and corporate secrets before cloud LLM calls while reducing API token bills.",
       c4t: "4. Energy & Anti-Reverse-Engineering Core",
       c4d: "Hardware-aware architecture eliminating thermal throttling with exponential inversion resistance at 99.998% accuracy.",
+      c5t: "5. Hybrid LLM Weight & Memory Compression",
+      c5d: "Reduces attention projection weights by up to 45.6% and saves up to 90 GB at 405B scale to double context length.",
+      c6t: "6. Hardware-Locked Tensor Video Streaming",
+      c6d: "End-to-end client-server video compression and streaming protected by dual-side HWID and time-bound encryption.",
+      c7t: "7. Formally Verified Quantum Simulator",
+      c7d: "Overcomes the exponential quantum memory wall (50–60+ Qubits) at >99.7% fidelity, verified in Lean 4.",
       footerNote: "All architectures and algorithms are held in a private inventor vault pending patent filing and disclosed strictly under mutual NDA."
     }
   };
